@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BFHL Hierarchy Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <main class="shell">
+      <section class="panel left">
+        <p class="eyebrow">SRM Challenge</p>
+        <h1>BFHL Hierarchy API Playground</h1>
+        <p class="lead">
+          Enter edges as JSON array or comma/newline separated values. The app calls <code>/bfhl</code>
+          and visualizes trees, cycles, and summary metrics.
+        </p>
+
+        <label for="apiBase">API Base URL</label>
+        <input id="apiBase" type="text" placeholder="https://your-api-host.com" />
+
+        <label for="nodeInput">Node Data</label>
+        <textarea id="nodeInput" rows="12" spellcheck="false"></textarea>
+
+        <button id="submitBtn">Submit to /bfhl</button>
+        <p id="errorBox" class="error" hidden></p>
+      </section>
+
+      <section class="panel right">
+        <div class="result-header">
+          <h2>Response</h2>
+          <span id="statusChip" class="chip">idle</span>
+        </div>
+
+        <div id="resultRoot" class="result-root">
+          <p class="placeholder">Send a request to see structured response output.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
