@@ -9,10 +9,10 @@ app.use(cors());
 app.use(express.json({ limit: "100kb" }));
 
 const identity = {
-  fullName: process.env.FULL_NAME || "J Pradeep",
+  fullName: process.env.FULL_NAME || "jpradeep",
   dob: process.env.DOB_DDMMYYYY || "20012006",
   email: process.env.COLLEGE_EMAIL || "pj9034@srmist.edu.in",
-  roll: process.env.COLLEGE_ROLL || "RA2311003020358"
+  roll: process.env.COLLEGE_ROLL || "ra2311003020358"
 };
 
 app.get("/health", (req, res) => {
